@@ -26,7 +26,7 @@ public Action Event_PlayerClass(Handle hEvent, const char[] sEventName, bool bDo
 	return Plugin_Continue;
 }
 
-public Action Event_PlayerDeath(Handle hEvent, const char[] sEventName, bool bDontBroadcast)
+public void Event_PlayerDeath(Handle hEvent, const char[] sEventName, bool bDontBroadcast)
 {
 	int iVictim = GetClientOfUserId(GetEventInt(hEvent, "userid"));
 	int iAttacker = GetClientOfUserId(GetEventInt(hEvent, "attacker"));
